@@ -52,7 +52,7 @@ type IncomeProps = {
     totalItems: Record<string, any[] | null>;
 }
 
-export function DropdownTab({ label, contents, subContents, colour }: DropdownProps) {
+export function DropdownTab({ label, contents, subContents }: DropdownProps) {
     // const [expanded, setExpanded] = useToggle()
     const expanded = true;
 
